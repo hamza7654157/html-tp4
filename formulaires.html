@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 7  Formulaires</title>
+</head>
+<body>
+
+  <h1>Formulaire d'inscription au club de football</h1>
+
+  <form action="#" method="post">
+
+
+    <label for="nom">Nom :</label><br>
+    <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required><br><br>
+
+    >
+    <label for="email">Email :</label><br>
+    <input type="email" id="email" name="email" placeholder="Entrez votre email" required><br><br>
+
+    <label for="password">Mot de passe :</label><br>
+    <input type="password" id="password" name="password" placeholder="Mot de passe" required><br><br>
+
+    <input type="checkbox" id="abonnement" name="abonnement">
+    <label for="abonnement">Je souhaite recevoir la newsletter</label><br><br>
+
+    <p>Choisissez votre poste préféré :</p>
+    <input type="radio" id="attaquant" name="poste" value="attaquant">
+    <label for="attaquant">Attaquant</label><br>
+
+    <input type="radio" id="defenseur" name="poste" value="defenseur">
+    <label for="defenseur">Défenseur</label><br>
+
+    <input type="radio" id="gardien" name="poste" value="gardien">
+    <label for="gardien">Gardien</label><br><br>
+
+    <label for="club">Votre club préféré :</label><br>
+    <select id="club" name="club">
+      <option value="">--Sélectionnez--</option>
+      <option value="real">Real Madrid</option>
+      <option value="barca">FC Barcelone</option>
+      <option value="psg">PSG</option>
+      <option value="milan">AC Milan</option>
+    </select><br><br>
+
+    <label for="message">Votre message :</label><br>
+    <textarea id="message" name="message" rows="4" cols="40" placeholder="Écrivez votre message ici..."></textarea><br><br>
+
+    <input type="submit" value="Envoyer">
+
+  </form>
+   <a href="structure.html">revenir a l'arriere</a>
+
+
+</body>
+</html>
